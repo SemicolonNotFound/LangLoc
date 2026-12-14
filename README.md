@@ -6,6 +6,10 @@ LangLoc is a small, free, open source app for game developers and translators.
 No server, no account, no subscription: the developer and the translators download the same app,
 and the texts travel as a single `.langloc` file.
 
+[![LangLoc in 50 seconds: click to watch the video (narrated in Portuguese)](docs/promo.jpg)](https://github.com/SemicolonNotFound/LangLoc/releases/download/v0.1.0/LangLoc-promo-pt.mp4)
+
+▶ [Watch the 50-second video](https://github.com/SemicolonNotFound/LangLoc/releases/download/v0.1.0/LangLoc-promo-pt.mp4) (narrated in Portuguese).
+
 > 🇧🇷 Em português: veja [docs/especificacao.md](docs/especificacao.md).
 
 ## Download
