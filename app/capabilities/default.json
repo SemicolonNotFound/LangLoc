@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "What the LangLoc window may use",
+  "windows": ["main"],
+  "permissions": ["core:default", "core:window:allow-destroy", "dialog:default"]
+}

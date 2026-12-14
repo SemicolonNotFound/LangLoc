@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>LangLoc</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="topbar">
+    <button id="back" class="icon-btn" data-act="back" hidden></button>
+    <img class="topbar-logo" src="logo.svg" alt="" width="22" height="22">
+    <div class="topbar-title">
+      <strong id="title">LangLoc</strong>
+      <span id="subtitle"></span>
+    </div>
+    <span id="saved" class="saved" role="status" aria-live="polite"></span>
+    <span class="spacer"></span>
+    <label class="ui-lang">
+      <span id="ui-lang-icon" aria-hidden="true"></span>
+      <select id="ui-lang"></select>
+    </label>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <dialog id="dlg"></dialog>
+  <div id="toasts" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

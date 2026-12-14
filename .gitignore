@@ -1,0 +1,11 @@
+/target/
+/node_modules/
+/app/gen/
+*.tmp~
+*.history/
+
+# Downloaded tools (Android SDK, Java, ffmpeg) and local test data
+/android-sdk/
+/tools/
+/teste/
+/video/

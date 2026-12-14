@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="220" fill="url(#bg)"/>
+  <!-- back bubble: the original -->
+  <path d="M220 230h400a70 70 0 0 1 70 70v220a70 70 0 0 1-70 70H380l-110 90v-90h-50a70 70 0 0 1-70-70V300a70 70 0 0 1 70-70z" fill="#c7d2fe"/>
+  <rect x="240" y="330" width="300" height="40" rx="20" fill="#4338ca" opacity=".55"/>
+  <rect x="240" y="420" width="210" height="40" rx="20" fill="#4338ca" opacity=".55"/>
+  <!-- front bubble: the translation -->
+  <path d="M804 440H470a70 70 0 0 0-70 70v200a70 70 0 0 0 70 70h190l110 90v-90h34a70 70 0 0 0 70-70V510a70 70 0 0 0-70-70z" fill="#ffffff"/>
+  <rect x="490" y="540" width="280" height="40" rx="20" fill="#4f46e5"/>
+  <rect x="490" y="630" width="190" height="40" rx="20" fill="#4f46e5"/>
+</svg>

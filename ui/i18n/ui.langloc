@@ -1,0 +1,3447 @@
+{
+  "format": "langloc/1",
+  "project": {
+    "id": "langloc-ui",
+    "name": "LangLoc interface"
+  },
+  "version": "0.1.0",
+  "purpose": "project",
+  "source_language": "en",
+  "languages": {
+    "en": {
+      "name": "English",
+      "categories": {
+        "common": "Everywhere",
+        "home": "First screen",
+        "import": "Import",
+        "project": "Project",
+        "editor": "Translating",
+        "guide": "Guide"
+      }
+    },
+    "pt-BR": {
+      "name": "Português (Brasil)",
+      "reference": "en",
+      "categories": {
+        "common": "Em todo lugar",
+        "home": "Tela inicial",
+        "import": "Importar",
+        "project": "Projeto",
+        "editor": "Traduzindo",
+        "guide": "Guia"
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": "common"
+    },
+    {
+      "id": "home"
+    },
+    {
+      "id": "import"
+    },
+    {
+      "id": "project"
+    },
+    {
+      "id": "editor"
+    },
+    {
+      "id": "guide"
+    }
+  ],
+  "entries": {
+    "a11y.skip": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Skip to content",
+          "context": "Hidden link for keyboard and screen reader users, jumps past the top bar."
+        },
+        "pt-BR": {
+          "text": "Pular para o conteúdo",
+          "from": "en",
+          "from_text": "Skip to content",
+          "from_context": "Hidden link for keyboard and screen reader users, jumps past the top bar."
+        }
+      }
+    },
+    "top.back": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Back",
+          "context": "Top bar button that goes to the previous screen."
+        },
+        "pt-BR": {
+          "text": "Voltar",
+          "from": "en",
+          "from_text": "Back",
+          "from_context": "Top bar button that goes to the previous screen."
+        }
+      }
+    },
+    "top.uiLang": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Language of the app",
+          "context": "Label of the menu that changes the language of LangLoc itself."
+        },
+        "pt-BR": {
+          "text": "Idioma do app",
+          "from": "en",
+          "from_text": "Language of the app",
+          "from_context": "Label of the menu that changes the language of LangLoc itself."
+        }
+      }
+    },
+    "common.cancel": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Cancel",
+          "context": "Button in dialogs."
+        },
+        "pt-BR": {
+          "text": "Cancelar",
+          "from": "en",
+          "from_text": "Cancel",
+          "from_context": "Button in dialogs."
+        }
+      }
+    },
+    "common.close": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Close",
+          "context": "Button that closes a notification."
+        },
+        "pt-BR": {
+          "text": "Fechar",
+          "from": "en",
+          "from_text": "Close",
+          "from_context": "Button that closes a notification."
+        }
+      }
+    },
+    "common.save": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Save",
+          "context": "Button in dialogs."
+        },
+        "pt-BR": {
+          "text": "Salvar",
+          "from": "en",
+          "from_text": "Save",
+          "from_context": "Button in dialogs."
+        }
+      }
+    },
+    "common.copy": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Copy",
+          "context": "Button that copies text to the clipboard."
+        },
+        "pt-BR": {
+          "text": "Copiar",
+          "from": "en",
+          "from_text": "Copy",
+          "from_context": "Button that copies text to the clipboard."
+        }
+      }
+    },
+    "common.copied": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Copied",
+          "context": "Short notification after copying."
+        },
+        "pt-BR": {
+          "text": "Copiado",
+          "from": "en",
+          "from_text": "Copied",
+          "from_context": "Short notification after copying."
+        }
+      }
+    },
+    "save.saving": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Saving…",
+          "context": "Top bar status while the file is being saved. Saving is automatic."
+        },
+        "pt-BR": {
+          "text": "Salvando…",
+          "from": "en",
+          "from_text": "Saving…",
+          "from_context": "Top bar status while the file is being saved. Saving is automatic."
+        }
+      }
+    },
+    "save.saved": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Saved",
+          "context": "Top bar status after the file was saved."
+        },
+        "pt-BR": {
+          "text": "Salvo",
+          "from": "en",
+          "from_text": "Saved",
+          "from_context": "Top bar status after the file was saved."
+        }
+      }
+    },
+    "save.error": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "Could not save: {error}",
+          "context": "{error} is the system message, in English."
+        },
+        "pt-BR": {
+          "text": "Não deu para salvar: {error}",
+          "from": "en",
+          "from_text": "Could not save: {error}",
+          "from_context": "{error} is the system message, in English."
+        }
+      }
+    },
+    "home.tagline": {
+      "category": "home",
+      "texts": {
+        "en": {
+          "text": "Translate your game’s texts. One file goes to the translator, one file comes back.",
+          "context": "Subtitle on the first screen, under the app name."
+        },
+        "pt-BR": {
+          "text": "Traduza os textos do seu jogo. Um arquivo vai para o tradutor, um arquivo volta.",
+          "from": "en",
+          "from_text": "Translate your game’s texts. One file goes to the translator, one file comes back.",
+          "from_context": "Subtitle on the first screen, under the app name."
+        }
+      }
+    },
+    "home.open": {
+      "category": "home",
+      "texts": {
+        "en": {
+          "text": "Open a file",
+          "context": "Big button on the first screen."
+        },
+        "pt-BR": {
+          "text": "Abrir um arquivo",
+          "from": "en",
+          "from_text": "Open a file",
+          "from_context": "Big button on the first screen."
+        }
+      }
+    },
+    "home.open.desc": {
+      "category": "home",
+      "texts": {
+        "en": {
+          "text": "A .langloc project, a file someone sent you, or a game texts file.",
+          "context": "Description under \"Open a file\". Keep \".langloc\"."
+        },
+        "pt-BR": {
+          "text": "Um projeto .langloc, um arquivo que alguém mandou para você, ou um arquivo de textos do jogo.",
+          "from": "en",
+          "from_text": "A .langloc project, a file someone sent you, or a game texts file.",
+          "from_context": "Description under \"Open a file\". Keep \".langloc\"."
+        }
+      }
+    },
+    "home.import": {
+      "category": "home",
+      "texts": {
+        "en": {
+          "text": "Import a folder",
+          "context": "Big button on the first screen, for game developers."
+        },
+        "pt-BR": {
+          "text": "Importar uma pasta",
+          "from": "en",
+          "from_text": "Import a folder",
+          "from_context": "Big button on the first screen, for game developers."
+        }
+      }
+    },
+    "home.import.desc": {
+      "category": "home",
+      "texts": {
+        "en": {
+          "text": "The game’s text folder: one file per language, like en.json and fr.json, or a locale folder.",
+          "context": "Description under \"Import a folder\". Keep the file names."
+        },
+        "pt-BR": {
+          "text": "A pasta de textos do jogo: um arquivo por idioma, como en.json e fr.json, ou uma pasta de idiomas.",
+          "from": "en",
+          "from_text": "The game’s text folder: one file per language, like en.json and fr.json, or a locale folder.",
+          "from_context": "Description under \"Import a folder\". Keep the file names."
+        }
+      }
+    },
+    "home.recent": {
+      "category": "home",
+      "texts": {
+        "en": {
+          "text": "Recent",
+          "context": "Title of the list of files opened lately."
+        },
+        "pt-BR": {
+          "text": "Recentes",
+          "from": "en",
+          "from_text": "Recent",
+          "from_context": "Title of the list of files opened lately."
+        }
+      }
+    },
+    "home.forget": {
+      "category": "home",
+      "texts": {
+        "en": {
+          "text": "Remove {name} from the list",
+          "context": "{name} is a file name. Only removes it from the recent list, the file is not deleted."
+        },
+        "pt-BR": {
+          "text": "Tirar {name} da lista",
+          "from": "en",
+          "from_text": "Remove {name} from the list",
+          "from_context": "{name} is a file name. Only removes it from the recent list, the file is not deleted."
+        }
+      }
+    },
+    "import.pick": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Folder with the game texts",
+          "context": "Title of the system window to choose a folder."
+        },
+        "pt-BR": {
+          "text": "Pasta com os textos do jogo",
+          "from": "en",
+          "from_text": "Folder with the game texts",
+          "from_context": "Title of the system window to choose a folder."
+        }
+      }
+    },
+    "import.none": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "No language files were found in this folder.",
+          "context": "Error after choosing a folder with no texts."
+        },
+        "pt-BR": {
+          "text": "Não encontrei arquivos de idioma nesta pasta.",
+          "from": "en",
+          "from_text": "No language files were found in this folder.",
+          "from_context": "Error after choosing a folder with no texts."
+        }
+      }
+    },
+    "import.title": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Import texts",
+          "context": "Dialog title."
+        },
+        "pt-BR": {
+          "text": "Importar textos",
+          "from": "en",
+          "from_text": "Import texts",
+          "from_context": "Dialog title."
+        }
+      }
+    },
+    "import.found": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "{n} language files found.",
+          "context": "{n} is a number."
+        },
+        "pt-BR": {
+          "text": "{n} arquivos de idioma encontrados.",
+          "from": "en",
+          "from_text": "{n} language files found.",
+          "from_context": "{n} is a number."
+        }
+      }
+    },
+    "import.catalog": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "This folder uses the catalog.json format, with {n} languages:",
+          "context": "{n} is a number. Keep \"catalog.json\"."
+        },
+        "pt-BR": {
+          "text": "Esta pasta usa o formato catalog.json, com {n} idiomas:",
+          "from": "en",
+          "from_text": "This folder uses the catalog.json format, with {n} languages:",
+          "from_context": "{n} is a number. Keep \"catalog.json\"."
+        }
+      }
+    },
+    "import.source": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Original language",
+          "context": "Label of a menu: the language the game was written in."
+        },
+        "pt-BR": {
+          "text": "Idioma original",
+          "from": "en",
+          "from_text": "Original language",
+          "from_context": "Label of a menu: the language the game was written in."
+        }
+      }
+    },
+    "import.source.help": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "The language the texts were written in. Translators start from it.",
+          "context": "Help under \"Original language\"."
+        },
+        "pt-BR": {
+          "text": "O idioma em que os textos foram escritos. Os tradutores partem dele.",
+          "from": "en",
+          "from_text": "The language the texts were written in. Translators start from it.",
+          "from_context": "Help under \"Original language\"."
+        }
+      }
+    },
+    "import.langs": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Languages to import",
+          "context": "Title of a list of checkboxes."
+        },
+        "pt-BR": {
+          "text": "Idiomas para importar",
+          "from": "en",
+          "from_text": "Languages to import",
+          "from_context": "Title of a list of checkboxes."
+        }
+      }
+    },
+    "import.langs.help": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Uncheck files that are not texts, like settings.",
+          "context": "Help under the list of languages."
+        },
+        "pt-BR": {
+          "text": "Desmarque arquivos que não são textos, como configurações.",
+          "from": "en",
+          "from_text": "Uncheck files that are not texts, like settings.",
+          "from_context": "Help under the list of languages."
+        }
+      }
+    },
+    "import.ok": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Import",
+          "context": "Button that confirms the import."
+        },
+        "pt-BR": {
+          "text": "Importar",
+          "from": "en",
+          "from_text": "Import",
+          "from_context": "Button that confirms the import."
+        }
+      }
+    },
+    "import.saveAs": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Save the project as",
+          "context": "Title of the system window to choose where to save."
+        },
+        "pt-BR": {
+          "text": "Salvar o projeto como",
+          "from": "en",
+          "from_text": "Save the project as",
+          "from_context": "Title of the system window to choose where to save."
+        }
+      }
+    },
+    "import.done": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "{n} texts imported.",
+          "context": "{n} is a number."
+        },
+        "pt-BR": {
+          "text": "{n} textos importados.",
+          "from": "en",
+          "from_text": "{n} texts imported.",
+          "from_context": "{n} is a number."
+        }
+      }
+    },
+    "project.subtitle": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "version {v} · {file}",
+          "context": "Top bar. {v} is like 0.1.0, {file} is a file name."
+        },
+        "pt-BR": {
+          "text": "versão {v} · {file}",
+          "from": "en",
+          "from_text": "version {v} · {file}",
+          "from_context": "Top bar. {v} is like 0.1.0, {file} is a file name."
+        }
+      }
+    },
+    "project.summary": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{n} texts · {langs} languages · version {v}",
+          "context": "Under the project name. {n} and {langs} are numbers, {v} is like 0.1.0."
+        },
+        "pt-BR": {
+          "text": "{n} textos · {langs} idiomas · versão {v}",
+          "from": "en",
+          "from_text": "{n} texts · {langs} languages · version {v}",
+          "from_context": "Under the project name. {n} and {langs} are numbers, {v} is like 0.1.0."
+        }
+      }
+    },
+    "project.rename": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Rename project",
+          "context": "Button and dialog title."
+        },
+        "pt-BR": {
+          "text": "Renomear projeto",
+          "from": "en",
+          "from_text": "Rename project",
+          "from_context": "Button and dialog title."
+        }
+      }
+    },
+    "project.name": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Project name",
+          "context": "Field label."
+        },
+        "pt-BR": {
+          "text": "Nome do projeto",
+          "from": "en",
+          "from_text": "Project name",
+          "from_context": "Field label."
+        }
+      }
+    },
+    "project.export": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Export to the game",
+          "context": "Button that writes the texts back into the game files."
+        },
+        "pt-BR": {
+          "text": "Exportar para o jogo",
+          "from": "en",
+          "from_text": "Export to the game",
+          "from_context": "Button that writes the texts back into the game files."
+        }
+      }
+    },
+    "project.addLang": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Add language",
+          "context": "Button."
+        },
+        "pt-BR": {
+          "text": "Adicionar idioma",
+          "from": "en",
+          "from_text": "Add language",
+          "from_context": "Button."
+        }
+      }
+    },
+    "project.original": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Original",
+          "context": "Badge on the language the game was written in."
+        },
+        "pt-BR": {
+          "text": "Original",
+          "from": "en",
+          "from_text": "Original",
+          "from_context": "Badge on the language the game was written in."
+        }
+      }
+    },
+    "project.progress": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{done} of {total} texts",
+          "context": "Under a progress bar. Numbers."
+        },
+        "pt-BR": {
+          "text": "{done} de {total} textos",
+          "from": "en",
+          "from_text": "{done} of {total} texts",
+          "from_context": "Under a progress bar. Numbers."
+        }
+      }
+    },
+    "project.progressOf": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Progress of {lang}",
+          "context": "For screen readers. {lang} is a language name."
+        },
+        "pt-BR": {
+          "text": "Progresso de {lang}",
+          "from": "en",
+          "from_text": "Progress of {lang}",
+          "from_context": "For screen readers. {lang} is a language name."
+        }
+      }
+    },
+    "project.review": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{n} to review",
+          "context": "{n} is a number of texts whose original changed after they were translated."
+        },
+        "pt-BR": {
+          "text": "{n} para revisar",
+          "from": "en",
+          "from_text": "{n} to review",
+          "from_context": "{n} is a number of texts whose original changed after they were translated."
+        }
+      }
+    },
+    "project.translate": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Translate",
+          "context": "Button on a language card."
+        },
+        "pt-BR": {
+          "text": "Traduzir",
+          "from": "en",
+          "from_text": "Translate",
+          "from_context": "Button on a language card."
+        }
+      }
+    },
+    "project.editOriginal": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Edit original",
+          "context": "Button on the original language card."
+        },
+        "pt-BR": {
+          "text": "Editar original",
+          "from": "en",
+          "from_text": "Edit original",
+          "from_context": "Button on the original language card."
+        }
+      }
+    },
+    "project.credits": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Translation credits",
+          "context": "Title of the list of translators per language, to put in the game credits."
+        },
+        "pt-BR": {
+          "text": "Créditos de tradução",
+          "from": "en",
+          "from_text": "Translation credits",
+          "from_context": "Title of the list of translators per language, to put in the game credits."
+        }
+      }
+    },
+    "addLang.title": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Add a language",
+          "context": "Dialog title."
+        },
+        "pt-BR": {
+          "text": "Adicionar um idioma",
+          "from": "en",
+          "from_text": "Add a language",
+          "from_context": "Dialog title."
+        }
+      }
+    },
+    "addLang.label": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Language",
+          "context": "Field label."
+        },
+        "pt-BR": {
+          "text": "Idioma",
+          "from": "en",
+          "from_text": "Language",
+          "from_context": "Field label."
+        }
+      }
+    },
+    "addLang.placeholder": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "French, Deutsch, ja, zh-Hans…",
+          "context": "Example inside an empty field. Keep a mix of names and codes."
+        },
+        "pt-BR": {
+          "text": "Francês, Deutsch, ja, zh-Hans…",
+          "from": "en",
+          "from_text": "French, Deutsch, ja, zh-Hans…",
+          "from_context": "Example inside an empty field. Keep a mix of names and codes."
+        }
+      }
+    },
+    "addLang.help": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Type a name or a language code.",
+          "context": "Help under the field."
+        },
+        "pt-BR": {
+          "text": "Digite um nome ou um código de idioma.",
+          "from": "en",
+          "from_text": "Type a name or a language code.",
+          "from_context": "Help under the field."
+        }
+      }
+    },
+    "addLang.invalid": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Unknown language, or already in the project.",
+          "context": "Error under the field."
+        },
+        "pt-BR": {
+          "text": "Idioma desconhecido, ou já está no projeto.",
+          "from": "en",
+          "from_text": "Unknown language, or already in the project.",
+          "from_context": "Error under the field."
+        }
+      }
+    },
+    "addLang.ok": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Add",
+          "context": "Button."
+        },
+        "pt-BR": {
+          "text": "Adicionar",
+          "from": "en",
+          "from_text": "Add",
+          "from_context": "Button."
+        }
+      }
+    },
+    "addLang.done": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{lang} added.",
+          "context": "{lang} is a language name."
+        },
+        "pt-BR": {
+          "text": "{lang} adicionado.",
+          "from": "en",
+          "from_text": "{lang} added.",
+          "from_context": "{lang} is a language name."
+        }
+      }
+    },
+    "export.title": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Export to the game",
+          "context": "Dialog title."
+        },
+        "pt-BR": {
+          "text": "Exportar para o jogo",
+          "from": "en",
+          "from_text": "Export to the game",
+          "from_context": "Dialog title."
+        }
+      }
+    },
+    "export.body": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "The texts will be written in the game’s format, in this folder:",
+          "context": "Followed by a folder path."
+        },
+        "pt-BR": {
+          "text": "Os textos serão gravados no formato do jogo, nesta pasta:",
+          "from": "en",
+          "from_text": "The texts will be written in the game’s format, in this folder:",
+          "from_context": "Followed by a folder path."
+        }
+      }
+    },
+    "export.note": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Files of the same languages in that folder will be replaced.",
+          "context": "Warning in the export dialog."
+        },
+        "pt-BR": {
+          "text": "Os arquivos dos mesmos idiomas nessa pasta serão substituídos.",
+          "from": "en",
+          "from_text": "Files of the same languages in that folder will be replaced.",
+          "from_context": "Warning in the export dialog."
+        }
+      }
+    },
+    "export.ok": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Export",
+          "context": "Button."
+        },
+        "pt-BR": {
+          "text": "Exportar",
+          "from": "en",
+          "from_text": "Export",
+          "from_context": "Button."
+        }
+      }
+    },
+    "export.other": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Other folder…",
+          "context": "Button that lets you choose a different folder."
+        },
+        "pt-BR": {
+          "text": "Outra pasta…",
+          "from": "en",
+          "from_text": "Other folder…",
+          "from_context": "Button that lets you choose a different folder."
+        }
+      }
+    },
+    "export.done": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Exported to {path}",
+          "context": "{path} is a folder."
+        },
+        "pt-BR": {
+          "text": "Exportado para {path}",
+          "from": "en",
+          "from_text": "Exported to {path}",
+          "from_context": "{path} is a folder."
+        }
+      }
+    },
+    "author.title": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Your name in the credits",
+          "context": "Dialog shown the first time someone translates."
+        },
+        "pt-BR": {
+          "text": "Seu nome nos créditos",
+          "from": "en",
+          "from_text": "Your name in the credits",
+          "from_context": "Dialog shown the first time someone translates."
+        }
+      }
+    },
+    "author.body": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "It is saved with each text you translate, so the developer can credit you.",
+          "context": "Dialog text."
+        },
+        "pt-BR": {
+          "text": "Ele fica salvo em cada texto que você traduzir, para o dev colocar você nos créditos.",
+          "from": "en",
+          "from_text": "It is saved with each text you translate, so the developer can credit you.",
+          "from_context": "Dialog text."
+        }
+      }
+    },
+    "author.label": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Name or nickname",
+          "context": "Field label."
+        },
+        "pt-BR": {
+          "text": "Nome ou apelido",
+          "from": "en",
+          "from_text": "Name or nickname",
+          "from_context": "Field label."
+        }
+      }
+    },
+    "author.skip": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Skip",
+          "context": "Button: continue without a name."
+        },
+        "pt-BR": {
+          "text": "Pular",
+          "from": "en",
+          "from_text": "Skip",
+          "from_context": "Button: continue without a name."
+        }
+      }
+    },
+    "ed.editingOriginal": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Editing the original ({lang})",
+          "context": "Top bar. {lang} is a language name."
+        },
+        "pt-BR": {
+          "text": "Editando o original ({lang})",
+          "from": "en",
+          "from_text": "Editing the original ({lang})",
+          "from_context": "Top bar. {lang} is a language name."
+        }
+      }
+    },
+    "ed.from": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Translate from",
+          "context": "Label of a menu to choose the language to read from."
+        },
+        "pt-BR": {
+          "text": "Traduzir a partir de",
+          "from": "en",
+          "from_text": "Translate from",
+          "from_context": "Label of a menu to choose the language to read from."
+        }
+      }
+    },
+    "ed.search": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Search texts and keys",
+          "context": "Search field. A key is the id of a text in the game code."
+        },
+        "pt-BR": {
+          "text": "Buscar textos e chaves",
+          "from": "en",
+          "from_text": "Search texts and keys",
+          "from_context": "Search field. A key is the id of a text in the game code."
+        }
+      }
+    },
+    "ed.filter": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Show",
+          "context": "For screen readers: name of the filter buttons."
+        },
+        "pt-BR": {
+          "text": "Mostrar",
+          "from": "en",
+          "from_text": "Show",
+          "from_context": "For screen readers: name of the filter buttons."
+        }
+      }
+    },
+    "ed.f.all": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "All",
+          "context": "Filter button: all texts."
+        },
+        "pt-BR": {
+          "text": "Todos",
+          "from": "en",
+          "from_text": "All",
+          "from_context": "Filter button: all texts."
+        }
+      }
+    },
+    "ed.f.todo": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "To do",
+          "context": "Filter button: texts with no translation yet. Keep it short."
+        },
+        "pt-BR": {
+          "text": "Faltam",
+          "from": "en",
+          "from_text": "To do",
+          "from_context": "Filter button: texts with no translation yet. Keep it short."
+        }
+      }
+    },
+    "ed.f.review": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Review",
+          "context": "Filter button: the original changed after translating. Keep it short."
+        },
+        "pt-BR": {
+          "text": "Revisar",
+          "from": "en",
+          "from_text": "Review",
+          "from_context": "Filter button: the original changed after translating. Keep it short."
+        }
+      }
+    },
+    "ed.f.done": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Done",
+          "context": "Filter button: translated texts. Keep it short."
+        },
+        "pt-BR": {
+          "text": "Prontos",
+          "from": "en",
+          "from_text": "Done",
+          "from_context": "Filter button: translated texts. Keep it short."
+        }
+      }
+    },
+    "ed.category": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Category",
+          "context": "For screen readers: the category menu."
+        },
+        "pt-BR": {
+          "text": "Categoria",
+          "from": "en",
+          "from_text": "Category",
+          "from_context": "For screen readers: the category menu."
+        }
+      }
+    },
+    "ed.allCats": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "All categories",
+          "context": "First option of the category menu."
+        },
+        "pt-BR": {
+          "text": "Todas as categorias",
+          "from": "en",
+          "from_text": "All categories",
+          "from_context": "First option of the category menu."
+        }
+      }
+    },
+    "ed.general": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "General",
+          "context": "Name of texts with no category."
+        },
+        "pt-BR": {
+          "text": "Geral",
+          "from": "en",
+          "from_text": "General",
+          "from_context": "Name of texts with no category."
+        }
+      }
+    },
+    "ed.list": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Texts",
+          "context": "For screen readers: the list of texts."
+        },
+        "pt-BR": {
+          "text": "Textos",
+          "from": "en",
+          "from_text": "Texts",
+          "from_context": "For screen readers: the list of texts."
+        }
+      }
+    },
+    "ed.empty": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Not translated yet",
+          "context": "In the list, under a text that has no translation."
+        },
+        "pt-BR": {
+          "text": "Ainda sem tradução",
+          "from": "en",
+          "from_text": "Not translated yet",
+          "from_context": "In the list, under a text that has no translation."
+        }
+      }
+    },
+    "ed.nothing": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "No texts match.",
+          "context": "Empty list after searching or filtering."
+        },
+        "pt-BR": {
+          "text": "Nenhum texto encontrado.",
+          "from": "en",
+          "from_text": "No texts match.",
+          "from_context": "Empty list after searching or filtering."
+        }
+      }
+    },
+    "ed.clear": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Clear filters",
+          "context": "Button."
+        },
+        "pt-BR": {
+          "text": "Limpar filtros",
+          "from": "en",
+          "from_text": "Clear filters",
+          "from_context": "Button."
+        }
+      }
+    },
+    "ed.pick": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Choose a text on the list.",
+          "context": "Shown when no text is selected."
+        },
+        "pt-BR": {
+          "text": "Escolha um texto na lista.",
+          "from": "en",
+          "from_text": "Choose a text on the list.",
+          "from_context": "Shown when no text is selected."
+        }
+      }
+    },
+    "ed.copyKey": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Copy key",
+          "context": "Button. A key is the id of a text in the game code."
+        },
+        "pt-BR": {
+          "text": "Copiar chave",
+          "from": "en",
+          "from_text": "Copy key",
+          "from_context": "Button. A key is the id of a text in the game code."
+        }
+      }
+    },
+    "ed.original": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Original · {lang}",
+          "context": "Title above the text to translate. {lang} is a language name."
+        },
+        "pt-BR": {
+          "text": "Original · {lang}",
+          "from": "en",
+          "from_text": "Original · {lang}",
+          "from_context": "Title above the text to translate. {lang} is a language name."
+        }
+      }
+    },
+    "ed.noRef": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "This text is empty in this language.",
+          "context": "When the language you translate from has no text here."
+        },
+        "pt-BR": {
+          "text": "Este texto está vazio neste idioma.",
+          "from": "en",
+          "from_text": "This text is empty in this language.",
+          "from_context": "When the language you translate from has no text here."
+        }
+      }
+    },
+    "ed.context": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Context",
+          "context": "Title of the note explaining where the text appears."
+        },
+        "pt-BR": {
+          "text": "Contexto",
+          "from": "en",
+          "from_text": "Context",
+          "from_context": "Title of the note explaining where the text appears."
+        }
+      }
+    },
+    "ed.changed": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "The original changed after this was translated.",
+          "context": "Warning."
+        },
+        "pt-BR": {
+          "text": "O original mudou depois que isto foi traduzido.",
+          "from": "en",
+          "from_text": "The original changed after this was translated.",
+          "from_context": "Warning."
+        }
+      }
+    },
+    "ed.changed.was": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "It used to be:",
+          "context": "Followed by the old original text."
+        },
+        "pt-BR": {
+          "text": "Antes era:",
+          "from": "en",
+          "from_text": "It used to be:",
+          "from_context": "Followed by the old original text."
+        }
+      }
+    },
+    "ed.stillOk": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Translation is still right",
+          "context": "Button: marks the text as reviewed without changing it."
+        },
+        "pt-BR": {
+          "text": "A tradução continua certa",
+          "from": "en",
+          "from_text": "Translation is still right",
+          "from_context": "Button: marks the text as reviewed without changing it."
+        }
+      }
+    },
+    "ed.originalText": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Original text",
+          "context": "Label of the text box when editing the original language."
+        },
+        "pt-BR": {
+          "text": "Texto original",
+          "from": "en",
+          "from_text": "Original text",
+          "from_context": "Label of the text box when editing the original language."
+        }
+      }
+    },
+    "ed.translation": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Translation · {lang}",
+          "context": "Label of the text box. {lang} is a language name."
+        },
+        "pt-BR": {
+          "text": "Tradução · {lang}",
+          "from": "en",
+          "from_text": "Translation · {lang}",
+          "from_context": "Label of the text box. {lang} is a language name."
+        }
+      }
+    },
+    "ed.ctxOriginal": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Context for translators",
+          "context": "Expandable section: where and how the text appears in the game."
+        },
+        "pt-BR": {
+          "text": "Contexto para os tradutores",
+          "from": "en",
+          "from_text": "Context for translators",
+          "from_context": "Expandable section: where and how the text appears in the game."
+        }
+      }
+    },
+    "ed.ctxOwn": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Add context in your language (optional)",
+          "context": "Expandable section: lets translators who read from your language understand the text."
+        },
+        "pt-BR": {
+          "text": "Adicionar contexto no seu idioma (opcional)",
+          "from": "en",
+          "from_text": "Add context in your language (optional)",
+          "from_context": "Expandable section: lets translators who read from your language understand the text."
+        }
+      }
+    },
+    "ed.ctx.placeholder": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Where it appears, who says it, tone, wordplay…",
+          "context": "Example inside the empty context box."
+        },
+        "pt-BR": {
+          "text": "Onde aparece, quem fala, tom, trocadilho…",
+          "from": "en",
+          "from_text": "Where it appears, who says it, tone, wordplay…",
+          "from_context": "Example inside the empty context box."
+        }
+      }
+    },
+    "ed.vars": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Placeholders:",
+          "context": "Before a list of {name} tags that the game replaces with values."
+        },
+        "pt-BR": {
+          "text": "Variáveis:",
+          "from": "en",
+          "from_text": "Placeholders:",
+          "from_context": "Before a list of {name} tags that the game replaces with values."
+        }
+      }
+    },
+    "ed.varInsert": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Click to insert",
+          "context": "Tooltip of a placeholder tag."
+        },
+        "pt-BR": {
+          "text": "Clique para inserir",
+          "from": "en",
+          "from_text": "Click to insert",
+          "from_context": "Tooltip of a placeholder tag."
+        }
+      }
+    },
+    "ed.varExample": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Example: {v} · click to insert",
+          "context": "{v} is an example value the game puts there."
+        },
+        "pt-BR": {
+          "text": "Exemplo: {v} · clique para inserir",
+          "from": "en",
+          "from_text": "Example: {v} · click to insert",
+          "from_context": "{v} is an example value the game puts there."
+        }
+      }
+    },
+    "ed.max": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "At most {max} characters fit on screen",
+          "context": "Tooltip of the character counter."
+        },
+        "pt-BR": {
+          "text": "Cabem no máximo {max} caracteres na tela",
+          "from": "en",
+          "from_text": "At most {max} characters fit on screen",
+          "from_context": "Tooltip of the character counter."
+        }
+      }
+    },
+    "ed.missingVars": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Missing in the translation: {vars}",
+          "context": "{vars} is a list like {n} {name}. The game needs them."
+        },
+        "pt-BR": {
+          "text": "Faltando na tradução: {vars}",
+          "from": "en",
+          "from_text": "Missing in the translation: {vars}",
+          "from_context": "{vars} is a list like {n} {name}. The game needs them."
+        }
+      }
+    },
+    "ed.unknownVars": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Not in the original: {vars}",
+          "context": "{vars} is a list like {n}."
+        },
+        "pt-BR": {
+          "text": "Não existe no original: {vars}",
+          "from": "en",
+          "from_text": "Not in the original: {vars}",
+          "from_context": "{vars} is a list like {n}."
+        }
+      }
+    },
+    "ed.tooLong": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "{n} characters too long",
+          "context": "{n} is a number."
+        },
+        "pt-BR": {
+          "text": "{n} caracteres a mais",
+          "from": "en",
+          "from_text": "{n} characters too long",
+          "from_context": "{n} is a number."
+        }
+      }
+    },
+    "ed.prev": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Previous",
+          "context": "Button."
+        },
+        "pt-BR": {
+          "text": "Anterior",
+          "from": "en",
+          "from_text": "Previous",
+          "from_context": "Button."
+        }
+      }
+    },
+    "ed.next": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Next",
+          "context": "Button."
+        },
+        "pt-BR": {
+          "text": "Próximo",
+          "from": "en",
+          "from_text": "Next",
+          "from_context": "Button."
+        }
+      }
+    },
+    "ed.nextTodo": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Next to do",
+          "context": "Button: jumps to the next text not translated or to review."
+        },
+        "pt-BR": {
+          "text": "Próximo que falta",
+          "from": "en",
+          "from_text": "Next to do",
+          "from_context": "Button: jumps to the next text not translated or to review."
+        }
+      }
+    },
+    "ed.allDone": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Nothing left to do here. 🎉",
+          "context": "Notification when every text is done."
+        },
+        "pt-BR": {
+          "text": "Não falta nada aqui. 🎉",
+          "from": "en",
+          "from_text": "Nothing left to do here. 🎉",
+          "from_context": "Notification when every text is done."
+        }
+      }
+    },
+    "st.todo": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "To do",
+          "context": "Status of a text with no translation."
+        },
+        "pt-BR": {
+          "text": "Falta",
+          "from": "en",
+          "from_text": "To do",
+          "from_context": "Status of a text with no translation."
+        }
+      }
+    },
+    "st.review": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Review",
+          "context": "Status: the original changed."
+        },
+        "pt-BR": {
+          "text": "Revisar",
+          "from": "en",
+          "from_text": "Review",
+          "from_context": "Status: the original changed."
+        }
+      }
+    },
+    "st.done": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Done",
+          "context": "Status: translated."
+        },
+        "pt-BR": {
+          "text": "Pronto",
+          "from": "en",
+          "from_text": "Done",
+          "from_context": "Status: translated."
+        }
+      }
+    },
+    "common.ok": {
+      "category": "common",
+      "texts": {
+        "en": {
+          "text": "OK",
+          "context": "Button that closes a message."
+        },
+        "pt-BR": {
+          "text": "OK",
+          "from": "en",
+          "from_text": "OK",
+          "from_context": "Button that closes a message."
+        }
+      }
+    },
+    "home.supported": {
+      "category": "home",
+      "texts": {
+        "en": {
+          "text": "Texts LangLoc can open",
+          "context": "Filter name in the system window to choose a file."
+        },
+        "pt-BR": {
+          "text": "Textos que o LangLoc abre",
+          "from": "en",
+          "from_text": "Texts LangLoc can open",
+          "from_context": "Filter name in the system window to choose a file."
+        }
+      }
+    },
+    "guide.teaser": {
+      "category": "home",
+      "texts": {
+        "en": {
+          "text": "How to prepare your game’s texts so translations come out right.",
+          "context": "Under the guide link on the first screen."
+        },
+        "pt-BR": {
+          "text": "Como preparar os textos do seu jogo para as traduções saírem certas.",
+          "from": "en",
+          "from_text": "How to prepare your game’s texts so translations come out right.",
+          "from_context": "Under the guide link on the first screen."
+        }
+      }
+    },
+    "import.table": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "This file is a table. Check what each column is: the key, the context, and which language each text column holds.",
+          "context": "Import dialog for CSV and JSON tables."
+        },
+        "pt-BR": {
+          "text": "Este arquivo é uma tabela. Confira o que é cada coluna: a chave, o contexto e o idioma de cada coluna de texto.",
+          "from": "en",
+          "from_text": "This file is a table. Check what each column is: the key, the context, and which language each text column holds.",
+          "from_context": "Import dialog for CSV and JSON tables."
+        }
+      }
+    },
+    "import.key": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Key (id of each text)",
+          "context": "Field label. A key is the id the game code uses for a text."
+        },
+        "pt-BR": {
+          "text": "Chave (id de cada texto)",
+          "from": "en",
+          "from_text": "Key (id of each text)",
+          "from_context": "Field label. A key is the id the game code uses for a text."
+        }
+      }
+    },
+    "import.objectKey": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "The name of each object",
+          "context": "Option: in JSON like {\"play\": {...}}, the key is \"play\"."
+        },
+        "pt-BR": {
+          "text": "O nome de cada objeto",
+          "from": "en",
+          "from_text": "The name of each object",
+          "from_context": "Option: in JSON like {\"play\": {...}}, the key is \"play\"."
+        }
+      }
+    },
+    "import.context": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Context for translators",
+          "context": "Field label: which column explains where the text appears."
+        },
+        "pt-BR": {
+          "text": "Contexto para os tradutores",
+          "from": "en",
+          "from_text": "Context for translators",
+          "from_context": "Field label: which column explains where the text appears."
+        }
+      }
+    },
+    "import.noContext": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "None",
+          "context": "Option: there is no context column."
+        },
+        "pt-BR": {
+          "text": "Nenhuma",
+          "from": "en",
+          "from_text": "None",
+          "from_context": "Option: there is no context column."
+        }
+      }
+    },
+    "import.columns": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Language of each column",
+          "context": "Title of the list of columns."
+        },
+        "pt-BR": {
+          "text": "Idioma de cada coluna",
+          "from": "en",
+          "from_text": "Language of each column",
+          "from_context": "Title of the list of columns."
+        }
+      }
+    },
+    "import.columns.help": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Type the language code (en, fr, pt-BR…). Leave empty to ignore the column: it stays as it is.",
+          "context": "Help above the list of columns."
+        },
+        "pt-BR": {
+          "text": "Digite o código do idioma (en, fr, pt-BR…). Deixe vazio para ignorar a coluna: ela fica como está.",
+          "from": "en",
+          "from_text": "Type the language code (en, fr, pt-BR…). Leave empty to ignore the column: it stays as it is.",
+          "from_context": "Help above the list of columns."
+        }
+      }
+    },
+    "import.ignore": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "not a language",
+          "context": "Placeholder inside an empty code field. Short."
+        },
+        "pt-BR": {
+          "text": "não é idioma",
+          "from": "en",
+          "from_text": "not a language",
+          "from_context": "Placeholder inside an empty code field. Short."
+        }
+      }
+    },
+    "import.source.code": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "The code of the language the game was written in.",
+          "context": "Help under the original language field."
+        },
+        "pt-BR": {
+          "text": "O código do idioma em que o jogo foi escrito.",
+          "from": "en",
+          "from_text": "The code of the language the game was written in.",
+          "from_context": "Help under the original language field."
+        }
+      }
+    },
+    "import.source.inside": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "In this format the original text is inside each file. Usually English (en).",
+          "context": "Help for PO and XLIFF files."
+        },
+        "pt-BR": {
+          "text": "Neste formato o texto original fica dentro de cada arquivo. Normalmente inglês (en).",
+          "from": "en",
+          "from_text": "In this format the original text is inside each file. Usually English (en).",
+          "from_context": "Help for PO and XLIFF files."
+        }
+      }
+    },
+    "import.fileLang": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Language of this file",
+          "context": "Field label when the file name does not say the language."
+        },
+        "pt-BR": {
+          "text": "Idioma deste arquivo",
+          "from": "en",
+          "from_text": "Language of this file",
+          "from_context": "Field label when the file name does not say the language."
+        }
+      }
+    },
+    "import.fileLang.help": {
+      "category": "import",
+      "texts": {
+        "en": {
+          "text": "Its name does not say the language. Type its code: en, pt-BR, ja…",
+          "context": "Help under \"Language of this file\"."
+        },
+        "pt-BR": {
+          "text": "O nome dele não diz o idioma. Digite o código: en, pt-BR, ja…",
+          "from": "en",
+          "from_text": "Its name does not say the language. Type its code: en, pt-BR, ja…",
+          "from_context": "Help under \"Language of this file\"."
+        }
+      }
+    },
+    "project.publish": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Send to translator",
+          "context": "Button: makes a file for a translator or reviewer."
+        },
+        "pt-BR": {
+          "text": "Enviar para tradutor",
+          "from": "en",
+          "from_text": "Send to translator",
+          "from_context": "Button: makes a file for a translator or reviewer."
+        }
+      }
+    },
+    "publish.help": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Makes one .langloc file with the texts of one language, to send to a translator or reviewer.",
+          "context": "Tooltip of \"Send to translator\"."
+        },
+        "pt-BR": {
+          "text": "Cria um arquivo .langloc com os textos de um idioma, para mandar a um tradutor ou revisor.",
+          "from": "en",
+          "from_text": "Makes one .langloc file with the texts of one language, to send to a translator or reviewer.",
+          "from_context": "Tooltip of \"Send to translator\"."
+        }
+      }
+    },
+    "project.receive": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Receive files",
+          "context": "Button: brings in files translators sent back."
+        },
+        "pt-BR": {
+          "text": "Receber arquivos",
+          "from": "en",
+          "from_text": "Receive files",
+          "from_context": "Button: brings in files translators sent back."
+        }
+      }
+    },
+    "receive.help": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Brings in the .langloc files translators and reviewers sent back. Several at once.",
+          "context": "Tooltip of \"Receive files\"."
+        },
+        "pt-BR": {
+          "text": "Traz os arquivos .langloc que tradutores e revisores devolveram. Vários de uma vez.",
+          "from": "en",
+          "from_text": "Brings in the .langloc files translators and reviewers sent back. Several at once.",
+          "from_context": "Tooltip of \"Receive files\"."
+        }
+      }
+    },
+    "project.startReview": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Review",
+          "context": "Button on the language card, for reviewers."
+        },
+        "pt-BR": {
+          "text": "Revisar",
+          "from": "en",
+          "from_text": "Review",
+          "from_context": "Button on the language card, for reviewers."
+        }
+      }
+    },
+    "project.suggestions": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{n} suggestions",
+          "context": "Badge on a language card. {n} is a number of suggestions from reviewers."
+        },
+        "pt-BR": {
+          "text": "{n} sugestões",
+          "from": "en",
+          "from_text": "{n} suggestions",
+          "from_context": "Badge on a language card. {n} is a number of suggestions from reviewers."
+        }
+      }
+    },
+    "project.howExport": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "The game never reads .langloc files: “Export to the game” writes the texts back in the game’s own files and format.",
+          "context": "Note at the bottom of the project screen."
+        },
+        "pt-BR": {
+          "text": "O jogo nunca lê arquivos .langloc: “Exportar para o jogo” grava os textos de volta nos arquivos e no formato do próprio jogo.",
+          "from": "en",
+          "from_text": "The game never reads .langloc files: “Export to the game” writes the texts back in the game’s own files and format.",
+          "from_context": "Note at the bottom of the project screen."
+        }
+      }
+    },
+    "role.trans.title": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{project} sent you this to translate into {lang}",
+          "context": "Banner for translators. {project} is a game name, {lang} a language."
+        },
+        "pt-BR": {
+          "text": "{project} mandou isto para você traduzir para {lang}",
+          "from": "en",
+          "from_text": "{project} sent you this to translate into {lang}",
+          "from_context": "Banner for translators. {project} is a game name, {lang} a language."
+        }
+      }
+    },
+    "role.trans.body": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Your work is saved in this file as you type. When you finish, or want to send a part, click “Send back” and send the new file to the developer.",
+          "context": "Banner text for translators."
+        },
+        "pt-BR": {
+          "text": "Seu trabalho fica salvo neste arquivo enquanto você digita. Quando terminar, ou quiser mandar uma parte, clique em “Devolver” e mande o arquivo novo para o dev.",
+          "from": "en",
+          "from_text": "Your work is saved in this file as you type. When you finish, or want to send a part, click “Send back” and send the new file to the developer.",
+          "from_context": "Banner text for translators."
+        }
+      }
+    },
+    "role.review.title": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{project} sent you this to review the {lang} translation",
+          "context": "Banner for reviewers."
+        },
+        "pt-BR": {
+          "text": "{project} mandou isto para você revisar a tradução em {lang}",
+          "from": "en",
+          "from_text": "{project} sent you this to review the {lang} translation",
+          "from_context": "Banner for reviewers."
+        }
+      }
+    },
+    "role.review.body": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Your changes become suggestions: the developer accepts or rejects each one. Write why when it helps. When you finish, click “Send back”.",
+          "context": "Banner text for reviewers."
+        },
+        "pt-BR": {
+          "text": "Suas mudanças viram sugestões: o dev aceita ou recusa cada uma. Escreva o motivo quando ajudar. Quando terminar, clique em “Devolver”.",
+          "from": "en",
+          "from_text": "Your changes become suggestions: the developer accepts or rejects each one. Write why when it helps. When you finish, click “Send back”.",
+          "from_context": "Banner text for reviewers."
+        }
+      }
+    },
+    "role.sendBack": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Send back",
+          "context": "Button: saves a copy of the file to send to the developer."
+        },
+        "pt-BR": {
+          "text": "Devolver",
+          "from": "en",
+          "from_text": "Send back",
+          "from_context": "Button: saves a copy of the file to send to the developer."
+        }
+      }
+    },
+    "role.sent.title": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Ready to send",
+          "context": "Dialog title after saving the file to send back."
+        },
+        "pt-BR": {
+          "text": "Pronto para mandar",
+          "from": "en",
+          "from_text": "Ready to send",
+          "from_context": "Dialog title after saving the file to send back."
+        }
+      }
+    },
+    "role.sent.body": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Send this file to the developer, by e-mail, chat or however you talk:",
+          "context": "Followed by a file path."
+        },
+        "pt-BR": {
+          "text": "Mande este arquivo para o dev, por e-mail, chat ou como vocês conversam:",
+          "from": "en",
+          "from_text": "Send this file to the developer, by e-mail, chat or however you talk:",
+          "from_context": "Followed by a file path."
+        }
+      }
+    },
+    "publish.title": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Send to a translator",
+          "context": "Dialog title."
+        },
+        "pt-BR": {
+          "text": "Enviar para um tradutor",
+          "from": "en",
+          "from_text": "Send to a translator",
+          "from_context": "Dialog title."
+        }
+      }
+    },
+    "publish.body": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Makes a .langloc file with everything the person needs: the texts, the context and the language to translate from.",
+          "context": "Dialog text."
+        },
+        "pt-BR": {
+          "text": "Cria um arquivo .langloc com tudo que a pessoa precisa: os textos, o contexto e o idioma de origem.",
+          "from": "en",
+          "from_text": "Makes a .langloc file with everything the person needs: the texts, the context and the language to translate from.",
+          "from_context": "Dialog text."
+        }
+      }
+    },
+    "publish.translate": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Translate",
+          "context": "Option title."
+        },
+        "pt-BR": {
+          "text": "Traduzir",
+          "from": "en",
+          "from_text": "Translate",
+          "from_context": "Option title."
+        }
+      }
+    },
+    "publish.translate.desc": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "They write the translation.",
+          "context": "Option description."
+        },
+        "pt-BR": {
+          "text": "A pessoa escreve a tradução.",
+          "from": "en",
+          "from_text": "They write the translation.",
+          "from_context": "Option description."
+        }
+      }
+    },
+    "publish.review": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Review",
+          "context": "Option title."
+        },
+        "pt-BR": {
+          "text": "Revisar",
+          "from": "en",
+          "from_text": "Review",
+          "from_context": "Option title."
+        }
+      }
+    },
+    "publish.review.desc": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "They suggest fixes; you accept or reject each one.",
+          "context": "Option description."
+        },
+        "pt-BR": {
+          "text": "A pessoa sugere correções; você aceita ou recusa cada uma.",
+          "from": "en",
+          "from_text": "They suggest fixes; you accept or reject each one.",
+          "from_context": "Option description."
+        }
+      }
+    },
+    "publish.lang": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Language",
+          "context": "Field label. To add one, use \"Add language\" first."
+        },
+        "pt-BR": {
+          "text": "Idioma",
+          "from": "en",
+          "from_text": "Language",
+          "from_context": "Field label. To add one, use \"Add language\" first."
+        }
+      }
+    },
+    "publish.version": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Version",
+          "context": "Field label, like 0.1.2."
+        },
+        "pt-BR": {
+          "text": "Versão",
+          "from": "en",
+          "from_text": "Version",
+          "from_context": "Field label, like 0.1.2."
+        }
+      }
+    },
+    "publish.version.changed": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "The original texts changed since the last file sent: new version suggested.",
+          "context": "Help under the version."
+        },
+        "pt-BR": {
+          "text": "Os textos originais mudaram desde o último envio: nova versão sugerida.",
+          "from": "en",
+          "from_text": "The original texts changed since the last file sent: new version suggested.",
+          "from_context": "Help under the version."
+        }
+      }
+    },
+    "publish.version.same": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "The original texts did not change since the last file sent.",
+          "context": "Help under the version."
+        },
+        "pt-BR": {
+          "text": "Os textos originais não mudaram desde o último envio.",
+          "from": "en",
+          "from_text": "The original texts did not change since the last file sent.",
+          "from_context": "Help under the version."
+        }
+      }
+    },
+    "publish.cats": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Which parts",
+          "context": "Title of a list of categories to send."
+        },
+        "pt-BR": {
+          "text": "Quais partes",
+          "from": "en",
+          "from_text": "Which parts",
+          "from_context": "Title of a list of categories to send."
+        }
+      }
+    },
+    "publish.cats.help": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Split the work: one translator gets menus, another gets dialogue. You join both when they come back.",
+          "context": "Help above the categories."
+        },
+        "pt-BR": {
+          "text": "Divida o trabalho: um tradutor fica com os menus, outro com os diálogos. Você junta os dois quando voltarem.",
+          "from": "en",
+          "from_text": "Split the work: one translator gets menus, another gets dialogue. You join both when they come back.",
+          "from_context": "Help above the categories."
+        }
+      }
+    },
+    "publish.ok": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Create file",
+          "context": "Button."
+        },
+        "pt-BR": {
+          "text": "Criar arquivo",
+          "from": "en",
+          "from_text": "Create file",
+          "from_context": "Button."
+        }
+      }
+    },
+    "publish.saveAs": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Save the file to send",
+          "context": "Title of the system window to choose where to save."
+        },
+        "pt-BR": {
+          "text": "Salvar o arquivo para enviar",
+          "from": "en",
+          "from_text": "Save the file to send",
+          "from_context": "Title of the system window to choose where to save."
+        }
+      }
+    },
+    "publish.done": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{file} created with {n} texts. Send it to the translator.",
+          "context": "{file} is a file name, {n} a number."
+        },
+        "pt-BR": {
+          "text": "{file} criado com {n} textos. Mande para o tradutor.",
+          "from": "en",
+          "from_text": "{file} created with {n} texts. Send it to the translator.",
+          "from_context": "{file} is a file name, {n} a number."
+        }
+      }
+    },
+    "publish.noLang": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Add the language to translate into first.",
+          "context": "Error when the project has only the original language."
+        },
+        "pt-BR": {
+          "text": "Adicione primeiro o idioma da tradução.",
+          "from": "en",
+          "from_text": "Add the language to translate into first.",
+          "from_context": "Error when the project has only the original language."
+        }
+      }
+    },
+    "receive.pick": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Files sent back",
+          "context": "Title of the system window to choose files."
+        },
+        "pt-BR": {
+          "text": "Arquivos devolvidos",
+          "from": "en",
+          "from_text": "Files sent back",
+          "from_context": "Title of the system window to choose files."
+        }
+      }
+    },
+    "receive.title": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Files received",
+          "context": "Dialog title."
+        },
+        "pt-BR": {
+          "text": "Arquivos recebidos",
+          "from": "en",
+          "from_text": "Files received",
+          "from_context": "Dialog title."
+        }
+      }
+    },
+    "receive.applied": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "texts go in",
+          "context": "After a number: texts that will be added. Short."
+        },
+        "pt-BR": {
+          "text": "textos entram",
+          "from": "en",
+          "from_text": "texts go in",
+          "from_context": "After a number: texts that will be added. Short."
+        }
+      }
+    },
+    "receive.suggestions": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "suggestions from reviewers",
+          "context": "After a number."
+        },
+        "pt-BR": {
+          "text": "sugestões de revisores",
+          "from": "en",
+          "from_text": "suggestions from reviewers",
+          "from_context": "After a number."
+        }
+      }
+    },
+    "receive.conflicts": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "conflicts: the same text translated in different ways",
+          "context": "After a number."
+        },
+        "pt-BR": {
+          "text": "conflitos: o mesmo texto traduzido de jeitos diferentes",
+          "from": "en",
+          "from_text": "conflicts: the same text translated in different ways",
+          "from_context": "After a number."
+        }
+      }
+    },
+    "receive.unknown": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "texts no longer in the project, ignored",
+          "context": "After a number."
+        },
+        "pt-BR": {
+          "text": "textos que não existem mais no projeto, ignorados",
+          "from": "en",
+          "from_text": "texts no longer in the project, ignored",
+          "from_context": "After a number."
+        }
+      }
+    },
+    "receive.note": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "The current version of the project is kept in its history before anything changes.",
+          "context": "Note in the dialog."
+        },
+        "pt-BR": {
+          "text": "A versão atual do projeto fica guardada no histórico antes de qualquer mudança.",
+          "from": "en",
+          "from_text": "The current version of the project is kept in its history before anything changes.",
+          "from_context": "Note in the dialog."
+        }
+      }
+    },
+    "receive.apply": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Bring in",
+          "context": "Button that applies the received files."
+        },
+        "pt-BR": {
+          "text": "Trazer",
+          "from": "en",
+          "from_text": "Bring in",
+          "from_context": "Button that applies the received files."
+        }
+      }
+    },
+    "receive.resolve": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Choose the conflicts",
+          "context": "Button that opens the conflicts screen."
+        },
+        "pt-BR": {
+          "text": "Escolher os conflitos",
+          "from": "en",
+          "from_text": "Choose the conflicts",
+          "from_context": "Button that opens the conflicts screen."
+        }
+      }
+    },
+    "receive.done": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{n} changes brought in.",
+          "context": "{n} is a number."
+        },
+        "pt-BR": {
+          "text": "{n} mudanças trazidas.",
+          "from": "en",
+          "from_text": "{n} changes brought in.",
+          "from_context": "{n} is a number."
+        }
+      }
+    },
+    "purpose.translation": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Translation",
+          "context": "Kind of file received."
+        },
+        "pt-BR": {
+          "text": "Tradução",
+          "from": "en",
+          "from_text": "Translation",
+          "from_context": "Kind of file received."
+        }
+      }
+    },
+    "purpose.review": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Review",
+          "context": "Kind of file received."
+        },
+        "pt-BR": {
+          "text": "Revisão",
+          "from": "en",
+          "from_text": "Review",
+          "from_context": "Kind of file received."
+        }
+      }
+    },
+    "purpose.project": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Project",
+          "context": "Kind of file received."
+        },
+        "pt-BR": {
+          "text": "Projeto",
+          "from": "en",
+          "from_text": "Project",
+          "from_context": "Kind of file received."
+        }
+      }
+    },
+    "conflicts.title": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Conflicts",
+          "context": "Screen title."
+        },
+        "pt-BR": {
+          "text": "Conflitos",
+          "from": "en",
+          "from_text": "Conflicts",
+          "from_context": "Screen title."
+        }
+      }
+    },
+    "conflicts.body": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "{n} texts were translated in different ways. Pick the one to keep for each.",
+          "context": "{n} is a number."
+        },
+        "pt-BR": {
+          "text": "{n} textos foram traduzidos de jeitos diferentes. Escolha qual fica em cada um.",
+          "from": "en",
+          "from_text": "{n} texts were translated in different ways. Pick the one to keep for each.",
+          "from_context": "{n} is a number."
+        }
+      }
+    },
+    "conflicts.pick": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Version to keep",
+          "context": "For screen readers: the options of a conflict."
+        },
+        "pt-BR": {
+          "text": "Versão que fica",
+          "from": "en",
+          "from_text": "Version to keep",
+          "from_context": "For screen readers: the options of a conflict."
+        }
+      }
+    },
+    "conflicts.current": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Already in the project",
+          "context": "Label of the option that keeps the current text."
+        },
+        "pt-BR": {
+          "text": "Já está no projeto",
+          "from": "en",
+          "from_text": "Already in the project",
+          "from_context": "Label of the option that keeps the current text."
+        }
+      }
+    },
+    "conflicts.apply": {
+      "category": "project",
+      "texts": {
+        "en": {
+          "text": "Apply choices",
+          "context": "Button."
+        },
+        "pt-BR": {
+          "text": "Aplicar escolhas",
+          "from": "en",
+          "from_text": "Apply choices",
+          "from_context": "Button."
+        }
+      }
+    },
+    "ed.reviewing": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "review",
+          "context": "Top bar, after the languages, when reviewing."
+        },
+        "pt-BR": {
+          "text": "revisão",
+          "from": "en",
+          "from_text": "review",
+          "from_context": "Top bar, after the languages, when reviewing."
+        }
+      }
+    },
+    "ed.f.suggest": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Suggested",
+          "context": "Filter button: texts with suggestions from reviewers. Short."
+        },
+        "pt-BR": {
+          "text": "Sugestões",
+          "from": "en",
+          "from_text": "Suggested",
+          "from_context": "Filter button: texts with suggestions from reviewers. Short."
+        }
+      }
+    },
+    "ed.fuzzy": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Marked as needing a look (fuzzy) in the original file.",
+          "context": "Warning for gettext files."
+        },
+        "pt-BR": {
+          "text": "Marcado como “precisa de revisão” (fuzzy) no arquivo original.",
+          "from": "en",
+          "from_text": "Marked as needing a look (fuzzy) in the original file.",
+          "from_context": "Warning for gettext files."
+        }
+      }
+    },
+    "ed.suggestions": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Suggestions from reviewers",
+          "context": "Title above suggestion cards."
+        },
+        "pt-BR": {
+          "text": "Sugestões dos revisores",
+          "from": "en",
+          "from_text": "Suggestions from reviewers",
+          "from_context": "Title above suggestion cards."
+        }
+      }
+    },
+    "ed.accept": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Accept",
+          "context": "Button: uses the suggestion as the translation."
+        },
+        "pt-BR": {
+          "text": "Aceitar",
+          "from": "en",
+          "from_text": "Accept",
+          "from_context": "Button: uses the suggestion as the translation."
+        }
+      }
+    },
+    "ed.reject": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Reject",
+          "context": "Button: discards the suggestion."
+        },
+        "pt-BR": {
+          "text": "Recusar",
+          "from": "en",
+          "from_text": "Reject",
+          "from_context": "Button: discards the suggestion."
+        }
+      }
+    },
+    "ed.anon": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Someone",
+          "context": "Shown instead of a name when the reviewer gave none."
+        },
+        "pt-BR": {
+          "text": "Alguém",
+          "from": "en",
+          "from_text": "Someone",
+          "from_context": "Shown instead of a name when the reviewer gave none."
+        }
+      }
+    },
+    "ed.currentTranslation": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Current translation · {lang}",
+          "context": "Title above the text being reviewed."
+        },
+        "pt-BR": {
+          "text": "Tradução atual · {lang}",
+          "from": "en",
+          "from_text": "Current translation · {lang}",
+          "from_context": "Title above the text being reviewed."
+        }
+      }
+    },
+    "ed.yourSuggestion": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Your suggestion",
+          "context": "Label of the text box when reviewing."
+        },
+        "pt-BR": {
+          "text": "Sua sugestão",
+          "from": "en",
+          "from_text": "Your suggestion",
+          "from_context": "Label of the text box when reviewing."
+        }
+      }
+    },
+    "ed.reason": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Why (optional)",
+          "context": "Label: the reviewer explains the change."
+        },
+        "pt-BR": {
+          "text": "Por quê (opcional)",
+          "from": "en",
+          "from_text": "Why (optional)",
+          "from_context": "Label: the reviewer explains the change."
+        }
+      }
+    },
+    "ed.reason.placeholder": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Typo, wrong tone, does not fit on screen…",
+          "context": "Example inside the empty reason box."
+        },
+        "pt-BR": {
+          "text": "Erro de digitação, tom errado, não cabe na tela…",
+          "from": "en",
+          "from_text": "Typo, wrong tone, does not fit on screen…",
+          "from_context": "Example inside the empty reason box."
+        }
+      }
+    },
+    "ed.markup": {
+      "category": "editor",
+      "texts": {
+        "en": {
+          "text": "Keep the tags like <x id=\"1\"/> where they make sense: the game needs them.",
+          "context": "Hint for texts with XML tags. Keep the tag as it is."
+        },
+        "pt-BR": {
+          "text": "Mantenha as tags como <x id=\"1\"/> onde fizer sentido: o jogo precisa delas.",
+          "from": "en",
+          "from_text": "Keep the tags like <x id=\"1\"/> where they make sense: the game needs them.",
+          "from_context": "Hint for texts with XML tags. Keep the tag as it is."
+        }
+      }
+    },
+    "guide.title": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Guide: texts that are easy to translate",
+          "context": "Title of the guide screen and its link."
+        },
+        "pt-BR": {
+          "text": "Guia: textos fáceis de traduzir",
+          "from": "en",
+          "from_text": "Guide: texts that are easy to translate",
+          "from_context": "Title of the guide screen and its link."
+        }
+      }
+    },
+    "guide.intro": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "A few habits in how the game’s texts are written save translators hours and stop bugs in other languages. None of them is required: LangLoc opens whatever you have.",
+          "context": "Guide introduction."
+        },
+        "pt-BR": {
+          "text": "Alguns hábitos na hora de escrever os textos do jogo economizam horas dos tradutores e evitam bugs em outros idiomas. Nenhum é obrigatório: o LangLoc abre o que você tiver.",
+          "from": "en",
+          "from_text": "A few habits in how the game’s texts are written save translators hours and stop bugs in other languages. None of them is required: LangLoc opens whatever you have.",
+          "from_context": "Guide introduction."
+        }
+      }
+    },
+    "guide.flow.title": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "How the work goes",
+          "context": "Section title."
+        },
+        "pt-BR": {
+          "text": "Como o trabalho anda",
+          "from": "en",
+          "from_text": "How the work goes",
+          "from_context": "Section title."
+        }
+      }
+    },
+    "guide.flow.1.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Import",
+          "context": "Step title."
+        },
+        "pt-BR": {
+          "text": "Importar",
+          "from": "en",
+          "from_text": "Import",
+          "from_context": "Step title."
+        }
+      }
+    },
+    "guide.flow.1": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "The developer imports the game’s text files and saves a .langloc project. Context, limits and placeholders can be added there.",
+          "context": "Step text."
+        },
+        "pt-BR": {
+          "text": "O dev importa os arquivos de texto do jogo e salva um projeto .langloc. Dá para acrescentar contexto, limites e variáveis ali.",
+          "from": "en",
+          "from_text": "The developer imports the game’s text files and saves a .langloc project. Context, limits and placeholders can be added there.",
+          "from_context": "Step text."
+        }
+      }
+    },
+    "guide.flow.2.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Send",
+          "context": "Step title."
+        },
+        "pt-BR": {
+          "text": "Enviar",
+          "from": "en",
+          "from_text": "Send",
+          "from_context": "Step title."
+        }
+      }
+    },
+    "guide.flow.2": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "“Send to translator” makes one file per person: a language, and the parts they will do.",
+          "context": "Step text."
+        },
+        "pt-BR": {
+          "text": "“Enviar para tradutor” cria um arquivo por pessoa: um idioma e as partes que ela vai fazer.",
+          "from": "en",
+          "from_text": "“Send to translator” makes one file per person: a language, and the parts they will do.",
+          "from_context": "Step text."
+        }
+      }
+    },
+    "guide.flow.3.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Translate",
+          "context": "Step title."
+        },
+        "pt-BR": {
+          "text": "Traduzir",
+          "from": "en",
+          "from_text": "Translate",
+          "from_context": "Step title."
+        }
+      }
+    },
+    "guide.flow.3": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "The translator opens the file in LangLoc, translates and clicks “Send back”. Reviewers do the same and their changes become suggestions.",
+          "context": "Step text."
+        },
+        "pt-BR": {
+          "text": "O tradutor abre o arquivo no LangLoc, traduz e clica em “Devolver”. Revisores fazem o mesmo e as mudanças deles viram sugestões.",
+          "from": "en",
+          "from_text": "The translator opens the file in LangLoc, translates and clicks “Send back”. Reviewers do the same and their changes become suggestions.",
+          "from_context": "Step text."
+        }
+      }
+    },
+    "guide.flow.4.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Receive and export",
+          "context": "Step title."
+        },
+        "pt-BR": {
+          "text": "Receber e exportar",
+          "from": "en",
+          "from_text": "Receive and export",
+          "from_context": "Step title."
+        }
+      }
+    },
+    "guide.flow.4": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "“Receive files” joins everything; texts done twice in different ways are shown for you to pick. “Export to the game” writes the game’s files.",
+          "context": "Step text."
+        },
+        "pt-BR": {
+          "text": "“Receber arquivos” junta tudo; textos feitos duas vezes de jeitos diferentes aparecem para você escolher. “Exportar para o jogo” grava os arquivos do jogo.",
+          "from": "en",
+          "from_text": "“Receive files” joins everything; texts done twice in different ways are shown for you to pick. “Export to the game” writes the game’s files.",
+          "from_context": "Step text."
+        }
+      }
+    },
+    "guide.flow.note": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "The game never reads .langloc: it keeps reading its own files, as before.",
+          "context": "Note under the steps."
+        },
+        "pt-BR": {
+          "text": "O jogo nunca lê o .langloc: continua lendo os próprios arquivos, como antes.",
+          "from": "en",
+          "from_text": "The game never reads .langloc: it keeps reading its own files, as before.",
+          "from_context": "Note under the steps."
+        }
+      }
+    },
+    "guide.tips.title": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Good habits",
+          "context": "Section title."
+        },
+        "pt-BR": {
+          "text": "Bons hábitos",
+          "from": "en",
+          "from_text": "Good habits",
+          "from_context": "Section title."
+        }
+      }
+    },
+    "guide.keys.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Keys that name the place, not the text",
+          "context": "Tip title."
+        },
+        "pt-BR": {
+          "text": "Chaves que dizem o lugar, não o texto",
+          "from": "en",
+          "from_text": "Keys that name the place, not the text",
+          "from_context": "Tip title."
+        }
+      }
+    },
+    "guide.keys": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Use menu.play, not \"Play\" or text_12. When the English changes, the key stays and translators see what changed.",
+          "context": "Tip. Keep menu.play and text_12 as they are."
+        },
+        "pt-BR": {
+          "text": "Use menu.play, e não \"Play\" ou text_12. Quando o texto original muda, a chave continua e os tradutores veem o que mudou.",
+          "from": "en",
+          "from_text": "Use menu.play, not \"Play\" or text_12. When the English changes, the key stays and translators see what changed.",
+          "from_context": "Tip. Keep menu.play and text_12 as they are."
+        }
+      }
+    },
+    "guide.sentences.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Whole sentences, never pieces",
+          "context": "Tip title."
+        },
+        "pt-BR": {
+          "text": "Frases inteiras, nunca pedaços",
+          "from": "en",
+          "from_text": "Whole sentences, never pieces",
+          "from_context": "Tip title."
+        }
+      }
+    },
+    "guide.sentences": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "\"You have\" + number + \"coins\" cannot be translated: other languages change the order. Write \"You have {count} coins\".",
+          "context": "Tip. Keep {count}."
+        },
+        "pt-BR": {
+          "text": "\"Você tem\" + número + \"moedas\" não dá para traduzir: outros idiomas mudam a ordem. Escreva \"Você tem {count} moedas\".",
+          "from": "en",
+          "from_text": "\"You have\" + number + \"coins\" cannot be translated: other languages change the order. Write \"You have {count} coins\".",
+          "from_context": "Tip. Keep {count}."
+        }
+      }
+    },
+    "guide.vars.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Placeholders with names",
+          "context": "Tip title."
+        },
+        "pt-BR": {
+          "text": "Variáveis com nome",
+          "from": "en",
+          "from_text": "Placeholders with names",
+          "from_context": "Tip title."
+        }
+      }
+    },
+    "guide.vars": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "{count} and {player} tell the translator what goes there; %s and %d do not. LangLoc warns when one goes missing.",
+          "context": "Tip. Keep {count}, {player}, %s and %d."
+        },
+        "pt-BR": {
+          "text": "{count} e {player} dizem ao tradutor o que vai ali; %s e %d não. O LangLoc avisa quando alguma some.",
+          "from": "en",
+          "from_text": "{count} and {player} tell the translator what goes there; %s and %d do not. LangLoc warns when one goes missing.",
+          "from_context": "Tip. Keep {count}, {player}, %s and %d."
+        }
+      }
+    },
+    "guide.context.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Context where it is ambiguous",
+          "context": "Tip title."
+        },
+        "pt-BR": {
+          "text": "Contexto onde é ambíguo",
+          "from": "en",
+          "from_text": "Context where it is ambiguous",
+          "from_context": "Tip title."
+        }
+      }
+    },
+    "guide.context": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "\"Play\" is a button or a theatre play? \"Fire\" means shoot, or flames? One line of context saves a wrong translation.",
+          "context": "Tip. The examples are English words: you may swap them for ambiguous words of your language."
+        },
+        "pt-BR": {
+          "text": "\"Play\" é jogar ou peça de teatro? \"Fire\" é atirar ou fogo? Uma linha de contexto evita uma tradução errada.",
+          "from": "en",
+          "from_text": "\"Play\" is a button or a theatre play? \"Fire\" means shoot, or flames? One line of context saves a wrong translation.",
+          "from_context": "Tip. The examples are English words: you may swap them for ambiguous words of your language."
+        }
+      }
+    },
+    "guide.max.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Say how much fits",
+          "context": "Tip title."
+        },
+        "pt-BR": {
+          "text": "Diga quanto cabe",
+          "from": "en",
+          "from_text": "Say how much fits",
+          "from_context": "Tip title."
+        }
+      }
+    },
+    "guide.max": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "German is often 30% longer than English. For buttons and small boxes, give a character limit: LangLoc counts as the translator types.",
+          "context": "Tip."
+        },
+        "pt-BR": {
+          "text": "Alemão costuma ser 30% mais longo que inglês. Para botões e caixas pequenas, dê um limite de caracteres: o LangLoc conta enquanto o tradutor digita.",
+          "from": "en",
+          "from_text": "German is often 30% longer than English. For buttons and small boxes, give a character limit: LangLoc counts as the translator types.",
+          "from_context": "Tip."
+        }
+      }
+    },
+    "guide.plural.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Plurals are not just \"s\"",
+          "context": "Tip title."
+        },
+        "pt-BR": {
+          "text": "Plural não é só \"s\"",
+          "from": "en",
+          "from_text": "Plurals are not just \"s\"",
+          "from_context": "Tip title."
+        }
+      }
+    },
+    "guide.plural": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Russian has three forms, Japanese one. Use your engine’s plural support (PO, ICU, i18next) instead of adding \"s\" in code.",
+          "context": "Tip."
+        },
+        "pt-BR": {
+          "text": "Russo tem três formas, japonês uma. Use o suporte a plural da sua engine (PO, ICU, i18next) em vez de pôr \"s\" no código.",
+          "from": "en",
+          "from_text": "Russian has three forms, Japanese one. Use your engine’s plural support (PO, ICU, i18next) instead of adding \"s\" in code.",
+          "from_context": "Tip."
+        }
+      }
+    },
+    "guide.reuse.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Do not reuse one text in two places",
+          "context": "Tip title."
+        },
+        "pt-BR": {
+          "text": "Não reaproveite um texto em dois lugares",
+          "from": "en",
+          "from_text": "Do not reuse one text in two places",
+          "from_context": "Tip title."
+        }
+      }
+    },
+    "guide.reuse": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "\"Open\" on a door and \"Open\" on a menu may be different words elsewhere. One key per place.",
+          "context": "Tip."
+        },
+        "pt-BR": {
+          "text": "\"Abrir\" numa porta e \"Abrir\" num menu podem ser palavras diferentes em outro idioma. Uma chave por lugar.",
+          "from": "en",
+          "from_text": "\"Open\" on a door and \"Open\" on a menu may be different words elsewhere. One key per place.",
+          "from_context": "Tip."
+        }
+      }
+    },
+    "guide.files.t": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "No text inside code or images",
+          "context": "Tip title."
+        },
+        "pt-BR": {
+          "text": "Nada de texto dentro do código ou de imagens",
+          "from": "en",
+          "from_text": "No text inside code or images",
+          "from_context": "Tip title."
+        }
+      }
+    },
+    "guide.files": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Every visible text in the text files, saved as UTF-8. Text baked into images or code cannot be translated.",
+          "context": "Tip."
+        },
+        "pt-BR": {
+          "text": "Todo texto visível nos arquivos de texto, salvos em UTF-8. Texto dentro de imagens ou do código não dá para traduzir.",
+          "from": "en",
+          "from_text": "Every visible text in the text files, saved as UTF-8. Text baked into images or code cannot be translated.",
+          "from_context": "Tip."
+        }
+      }
+    },
+    "guide.example.title": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Example",
+          "context": "Section title."
+        },
+        "pt-BR": {
+          "text": "Exemplo",
+          "from": "en",
+          "from_text": "Example",
+          "from_context": "Section title."
+        }
+      }
+    },
+    "guide.example.body": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "The same texts, hard and easy to translate:",
+          "context": "Followed by two code samples."
+        },
+        "pt-BR": {
+          "text": "Os mesmos textos, difícil e fácil de traduzir:",
+          "from": "en",
+          "from_text": "The same texts, hard and easy to translate:",
+          "from_context": "Followed by two code samples."
+        }
+      }
+    },
+    "guide.example.bad": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Hard",
+          "context": "Badge over a bad example."
+        },
+        "pt-BR": {
+          "text": "Difícil",
+          "from": "en",
+          "from_text": "Hard",
+          "from_context": "Badge over a bad example."
+        }
+      }
+    },
+    "guide.example.good": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Easy",
+          "context": "Badge over a good example."
+        },
+        "pt-BR": {
+          "text": "Fácil",
+          "from": "en",
+          "from_text": "Easy",
+          "from_context": "Badge over a good example."
+        }
+      }
+    },
+    "guide.example.best": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Best of all: a column or field with context, and the limit when there is one. A CSV like this is understood by LangLoc, spreadsheets and most engines:",
+          "context": "Followed by a CSV sample."
+        },
+        "pt-BR": {
+          "text": "Melhor ainda: uma coluna ou campo com contexto, e o limite quando houver. Um CSV assim é entendido pelo LangLoc, por planilhas e pela maioria das engines:",
+          "from": "en",
+          "from_text": "Best of all: a column or field with context, and the limit when there is one. A CSV like this is understood by LangLoc, spreadsheets and most engines:",
+          "from_context": "Followed by a CSV sample."
+        }
+      }
+    },
+    "guide.pivot.title": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Translating through another language",
+          "context": "Section title."
+        },
+        "pt-BR": {
+          "text": "Traduzindo por outro idioma",
+          "from": "en",
+          "from_text": "Translating through another language",
+          "from_context": "Section title."
+        }
+      }
+    },
+    "guide.pivot": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Each translation remembers which language it came from. A game written in German can be translated into English with English context, and the other translators read from the English, or from the German if they know it. Choose it in “Translate from”.",
+          "context": "Section text. Keep the button name \"Translate from\" as translated in this app."
+        },
+        "pt-BR": {
+          "text": "Cada tradução lembra de qual idioma veio. Um jogo escrito em alemão pode ser traduzido para o inglês com contexto em inglês, e os outros tradutores leem do inglês, ou do alemão se souberem. Escolha em “Traduzir a partir de”.",
+          "from": "en",
+          "from_text": "Each translation remembers which language it came from. A game written in German can be translated into English with English context, and the other translators read from the English, or from the German if they know it. Choose it in “Translate from”.",
+          "from_context": "Section text. Keep the button name \"Translate from\" as translated in this app."
+        }
+      }
+    },
+    "guide.formats.title": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Formats LangLoc reads and writes",
+          "context": "Section title."
+        },
+        "pt-BR": {
+          "text": "Formatos que o LangLoc lê e grava",
+          "from": "en",
+          "from_text": "Formats LangLoc reads and writes",
+          "from_context": "Section title."
+        }
+      }
+    },
+    "guide.formats.format": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Format",
+          "context": "Table header."
+        },
+        "pt-BR": {
+          "text": "Formato",
+          "from": "en",
+          "from_text": "Format",
+          "from_context": "Table header."
+        }
+      }
+    },
+    "guide.formats.who": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Used by",
+          "context": "Table header."
+        },
+        "pt-BR": {
+          "text": "Quem usa",
+          "from": "en",
+          "from_text": "Used by",
+          "from_context": "Table header."
+        }
+      }
+    },
+    "guide.formats.context": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Context comes from",
+          "context": "Table header."
+        },
+        "pt-BR": {
+          "text": "O contexto vem de",
+          "from": "en",
+          "from_text": "Context comes from",
+          "from_context": "Table header."
+        }
+      }
+    },
+    "guide.formats.json": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Most indie games, i18next, Unity and Godot plugins",
+          "context": "Table cell."
+        },
+        "pt-BR": {
+          "text": "A maioria dos jogos indie, i18next, plugins de Unity e Godot",
+          "from": "en",
+          "from_text": "Most indie games, i18next, Unity and Godot plugins",
+          "from_context": "Table cell."
+        }
+      }
+    },
+    "guide.formats.records": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "records (dialogue, items)",
+          "context": "Table cell, after \"JSON\"."
+        },
+        "pt-BR": {
+          "text": "por registros (diálogos, itens)",
+          "from": "en",
+          "from_text": "records (dialogue, items)",
+          "from_context": "Table cell, after \"JSON\"."
+        }
+      }
+    },
+    "guide.formats.records.who": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Dialogue lists and databases",
+          "context": "Table cell."
+        },
+        "pt-BR": {
+          "text": "Listas de diálogos e bancos de dados",
+          "from": "en",
+          "from_text": "Dialogue lists and databases",
+          "from_context": "Table cell."
+        }
+      }
+    },
+    "guide.formats.field": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "a field you choose",
+          "context": "Table cell."
+        },
+        "pt-BR": {
+          "text": "um campo que você escolhe",
+          "from": "en",
+          "from_text": "a field you choose",
+          "from_context": "Table cell."
+        }
+      }
+    },
+    "guide.formats.sheets": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "spreadsheets",
+          "context": "Table cell, in a list."
+        },
+        "pt-BR": {
+          "text": "planilhas",
+          "from": "en",
+          "from_text": "spreadsheets",
+          "from_context": "Table cell, in a list."
+        }
+      }
+    },
+    "guide.formats.column": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "a column you choose",
+          "context": "Table cell."
+        },
+        "pt-BR": {
+          "text": "uma coluna que você escolhe",
+          "from": "en",
+          "from_text": "a column you choose",
+          "from_context": "Table cell."
+        }
+      }
+    },
+    "guide.formats.opensource": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "open source games",
+          "context": "Table cell, in a list."
+        },
+        "pt-BR": {
+          "text": "jogos open source",
+          "from": "en",
+          "from_text": "open source games",
+          "from_context": "Table cell, in a list."
+        }
+      }
+    },
+    "guide.formats.pros": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "professional translation tools",
+          "context": "Table cell, in a list."
+        },
+        "pt-BR": {
+          "text": "ferramentas de tradutores profissionais",
+          "from": "en",
+          "from_text": "professional translation tools",
+          "from_context": "Table cell, in a list."
+        }
+      }
+    },
+    "guide.formats.ext": {
+      "category": "guide",
+      "texts": {
+        "en": {
+          "text": "Browser extensions",
+          "context": "Table cell."
+        },
+        "pt-BR": {
+          "text": "Extensões de navegador",
+          "from": "en",
+          "from_text": "Browser extensions",
+          "from_context": "Table cell."
+        }
+      }
+    }
+  }
+}
